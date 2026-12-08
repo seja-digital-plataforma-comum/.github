@@ -82,7 +82,7 @@ Para facilitar a localização do código-fonte mais recente, vale destacar que 
 Entretanto, recomenda-se verificar a branch disponível e sua atualização em cada repositório antes de utilizá-la como referência.
 
 
-## Guia rápido de navegação
+## Guia rápido de navegação nos repositórios
 
 Esta seção apresenta as principais orientações para navegar pelos repositórios e localizar os códigos-fonte e versões dos componentes da solução de Aplicativos de TV 3.0.
 
