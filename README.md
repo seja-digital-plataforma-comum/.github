@@ -77,7 +77,7 @@ As Tags de Release permitem acessar e baixar diretamente o código-fonte de uma 
 
 ### Branch principal
 
-Para facilitar a localização do código-fonte mais recente, vale destacar que a maioria dos repositórios da Plataforma Comum utiliza a branch `main` como branch principal.
+Para facilitar a localização do código-fonte mais recente, vale destacar que a maioria dos repositórios da Plataforma Comum utiliza a branch `stagging` como branch do atual ambiente de produção temporário.
 
 Entretanto, recomenda-se verificar a branch disponível e sua atualização em cada repositório antes de utilizá-la como referência.
 
