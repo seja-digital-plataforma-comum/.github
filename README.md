@@ -128,13 +128,13 @@ O arquivo baixado conterá o código-fonte correspondente à versão selecionada
 
 ### 5. Localizar a versão mais recente
 
-Na maioria dos repositórios da Plataforma Comum, a branch principal é denominada `main`.
+Na maioria dos repositórios da Plataforma Comum, a branch que se encontra em ambiente de produção temporário é a branch `stagging`.
 
 Para consultar o código disponível nessa branch:
 
 1. Acesse o repositório.
 2. Verifique o seletor de branches.
-3. Selecione `main`, quando disponível.
+3. Selecione `stagging`, quando disponível.
 4. Consulte os arquivos e o histórico de commits.
 
 **Atenção:** a branch `main` representa a referência principal de desenvolvimento, não necessariamente a última versão formalmente publicada. Para recuperar uma versão específica, utilize preferencialmente as Tags de Release.
