@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-https://github.com/seja-digital-plataforma-comum/.github
+[Informações sobre os repositórios](https://github.com/seja-digital-plataforma-comum/.github)
 
 <!--
 
