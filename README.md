@@ -13,11 +13,15 @@ referente ao Painel do Produtor, desenvolvido pela Empresa EiTV.
 
 Painel-do-Produtor (EiTV)
 
+
 PlataformaComum-Mobile (Atlantis)
 
-PlataformaComum-Infra_local_staging
+
+PlataformaComum-Infra_local_staging (Atlantis)
+
 
 PlataformaComum-Frontend_Producer-Platform-Frontend (Atlantis)
+
 PlataformaComum-Frontend_Common-Platform-Frontend (Atlantis)
 
 PlataformaComum-IA_Search (Atlantis)
