@@ -3,7 +3,7 @@
 [Informações importantes sobre os repositórios](https://github.com/seja-digital-plataforma-comum/.github)
 
 
-[Instruções de navegação no Projeto](https://github.com/seja-digital-plataforma-comum/.github/blob/main/Navegacao.md)
+<!--[Instruções de navegação no Projeto](https://github.com/seja-digital-plataforma-comum/.github/blob/main/Navegacao.md)-->
 
 <!--
 
