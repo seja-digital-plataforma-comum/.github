@@ -64,16 +64,15 @@ PlataformaComum-Backend_SR_Accessibility-Service (Atlantis)
 PlataformaComum-Backend_SR_Enquete-Integration-Service (Atlantis)
 
 
+Os requisitórios da Atlantis possuem Tags de release que indicam o versionamento do código do repositório. Exceto o repositório "PlataformaComum-Mobile"
 
+Juntamente a Tag é encontrado um código hexadecimal (ex. bbe4866) que representa a branch referente a versão apresentada.
 
+para identificar a branch equivalente a versão desejada, verifique o código hexadecimal da branch.
 
+Através das Tags é possível efetuar o download da versão desejada.
 
-
-
-
-
-
-Os requisitórios possuem Tags que indicam o versionamento do código do repositório.Onde possivel efetuar o download da versão desejada.
+para facilitar a busca de branchs, vale ressaltar que a maioria dos repositorios da Plataforma Comum em sua ultima versão encontam-se na branch "main"
 
 
 
