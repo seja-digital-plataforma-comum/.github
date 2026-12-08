@@ -1,4 +1,4 @@
-## Bem Vindo ao Repositório Github do Projeto de Aplicações de TV 3.0
+## Bem vindo ao repositório github do Projeto de Aplicações de TV 3.0
 
 [Informações importantes sobre os repositórios](https://github.com/seja-digital-plataforma-comum/.github)
 
