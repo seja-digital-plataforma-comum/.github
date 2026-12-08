@@ -7,6 +7,8 @@ O repositório contém os códigos-fonte e documentação de código dentro de c
  
 Materiais adicionais referentes ao projetos, tais como Capacitação e Transferência de Conhecimento (C&TC), com apresentações e gravações, assim como do processo de testes e validações (T&V) permanecem em repositório Dropbox da EAD.
 
+No Link abaixo apresentamos mais detalhes sobre a estruturação do organização e um guia para acesso rápido as principais informações.
+
 [Informações importantes sobre os repositórios](https://github.com/seja-digital-plataforma-comum/.github)
 
 
