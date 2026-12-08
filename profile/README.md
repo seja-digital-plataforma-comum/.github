@@ -1,4 +1,4 @@
-## Bem vindo ao Repositório da EAD Seja:Digital para os Aplicativos DTV+ para TVs Públicas (Pacote 1).
+## Bem vindo ao Repositório da EAD Seja:Digital para os Aplicativos DTV+ para TVs Públicas.
 
  
 Este repositório, é de acesso exclusivo das partes interessadas diretas do projeto (stakeholders), e os desenvolvedores de software do projeto do Pacote 1 e da Fase Adicional (2027).
