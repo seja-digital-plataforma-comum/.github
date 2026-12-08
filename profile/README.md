@@ -1,4 +1,11 @@
-## Bem vindo ao repositório github do Projeto de Aplicações de TV 3.0
+## Bem vindo ao Repositório da EAD Seja:Digital para os Aplicativos DTV+ para TVs Públicas (Pacote 1).
+
+ 
+Este repositório, é de acesso exclusivo das partes interessadas diretas do projeto (stakeholders), e os desenvolvedores de software do projeto do Pacote 1 e da Fase Adicional (2027).
+ 
+O repositório contém os códigos-fonte e documentação de código dentro de cada repositório de cada Produto Digital que compõe o projeto.
+ 
+Materiais adicionais referentes ao projetos, tais como Capacitação e Transferência de Conhecimento (C&TC), com apresentações e gravações, assim como do processo de testes e validações (T&V) permanecem em repositório Dropbox da EAD.
 
 [Informações importantes sobre os repositórios](https://github.com/seja-digital-plataforma-comum/.github)
 
