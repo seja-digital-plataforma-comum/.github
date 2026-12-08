@@ -1,6 +1,6 @@
 ## Bem vindo ao repositório Github do Projeto de Aplicações de TV 3.0
 
-[Informações sobre os repositórios](https://github.com/seja-digital-plataforma-comum/.github)
+[Informações importantes sobre os repositórios](https://github.com/seja-digital-plataforma-comum/.github)
 
 <!--
 
