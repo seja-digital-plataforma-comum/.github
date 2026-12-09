@@ -8,9 +8,9 @@ O acesso a este repositório é **exclusivo aos stakeholders e desenvolvedores e
 
 O ambiente está organizado em repositórios independentes, cada um dedicado a um componente específico da solução, contemplando seus respectivos códigos-fonte e documentação técnica.
 
-Atualmente, estão disponíveis **26 repositórios**, distribuídos da seguinte forma:
+Atualmente, estão disponíveis **27 repositórios**, distribuídos da seguinte forma:
 
-- **25 repositórios da Plataforma Comum**, desenvolvida pela empresa Atlantis.
+- **26 repositórios da Plataforma Comum**, desenvolvida pela empresa Atlantis.
 - **1 repositório do Painel do Produtor**, desenvolvido pela empresa EiTV.
 
 ## Repositórios disponíveis
@@ -25,6 +25,7 @@ Atualmente, estão disponíveis **26 repositórios**, distribuídos da seguinte 
 
 | Repositório | Empresa |
 |---|---|
+| `PlataformaComum-Doc` | Atlantis |
 | `PlataformaComum-Mobile` | Atlantis |
 | `PlataformaComum-Infra_local_staging` | Atlantis |
 | `PlataformaComum-Templates_Pipelines` | Atlantis |
