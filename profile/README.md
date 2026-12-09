@@ -3,7 +3,7 @@
  
 Este repositório, é de acesso exclusivo das partes interessadas diretas do projeto (stakeholders), e os desenvolvedores de software do projeto do Pacote 1 e da Fase Adicional (2027).
  
-O repositório contém os códigos-fonte e documentação de código dentro de cada repositório de cada Produto Digital que compõe o projeto.
+O repositório contém os códigos-fonte e documentação de código dentro do repositório de cada Produto Digital que compõe o projeto.
  
 Materiais adicionais referentes ao projetos, tais como Capacitação e Transferência de Conhecimento (C&TC), com apresentações e gravações, assim como do processo de testes e validações (T&V) permanecem em repositório Dropbox da EAD.
 
