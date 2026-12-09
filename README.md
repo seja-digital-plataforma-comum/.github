@@ -52,7 +52,7 @@ Atualmente, estão disponíveis **27 repositórios**, distribuídos da seguinte 
 | `PlataformaComum-Backend_SR_Accessibility-Service` | Atlantis |
 | `PlataformaComum-Backend_SR_Enquete-Integration-Service` | Atlantis |
 
-## Versionamento e identificação de versões
+## Versionamento e identificação de branch
 
 Os repositórios da Plataforma Comum mantidos pela Atlantis utilizam **Tags de Release** para identificar e disponibilizar versões específicas do código-fonte.
 
